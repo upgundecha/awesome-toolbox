@@ -112,6 +112,7 @@
 - [Serenity BDD](http://www.thucydides.info/#/) - _Java, JavaScript_
 
 ## Cool x-ray tools to Debug, Test or Investigate software and apps
+- [BestJSON](https://bestjson.com/) - Format, validate, and compare JSON response fixtures locally in the browser.
 - [Fiddler](https://www.telerik.com/fiddler)
 - [Charles Proxy](https://www.charlesproxy.com/) - _Paid_
 - [Wireshark](https://www.wireshark.org/)
