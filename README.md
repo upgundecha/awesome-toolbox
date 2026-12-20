@@ -167,6 +167,7 @@
 - [VSCode](https://code.visualstudio.com/)
 - [Postman](https://www.postman.com/)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Six tools to run effective remote and virtual online retrospective meetings for Agile delivery teams
 - [IdeaBoardz](https://ideaboardz.com/)
